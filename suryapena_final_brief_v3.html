@@ -1,0 +1,277 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 1.5rem 0 3rem; }
+.divider { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 2rem 0; }
+.label { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+
+.hero { background: #062847; border-radius: 16px; padding: 2.25rem 2rem; margin-bottom: 2rem; }
+.hero-eyebrow { font-size: 11px; color: #5E9BBF; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 500; margin-bottom: 12px; }
+.hero-title { font-size: 28px; font-weight: 500; color: #EAE8E2; margin-bottom: 6px; line-height: 1.25; }
+.hero-tagline { font-size: 14px; color: #5E9BBF; font-style: italic; margin-bottom: 1.5rem; }
+.hero-desc { font-size: 14px; color: #A8C4D6; line-height: 1.85; margin-bottom: 1.5rem; }
+.hero-rule { border: none; border-top: 0.5px solid #1A4A6B; margin: 1.5rem 0; }
+.pilar-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+.pilar { background: #0A3A5C; border-radius: 10px; padding: 14px 16px; }
+.pilar-num { font-size: 10px; color: #5E9BBF; font-weight: 500; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 5px; }
+.pilar-title { font-size: 13px; font-weight: 500; color: #EAE8E2; margin-bottom: 5px; }
+.pilar-desc { font-size: 11px; color: #7AAFC8; line-height: 1.6; }
+
+.layer-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 1.5rem; }
+.layer { border-radius: 10px; padding: 14px 16px; }
+.layer-zone { font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 5px; }
+.layer-name { font-size: 14px; font-weight: 500; margin-bottom: 5px; }
+.layer-desc { font-size: 11px; line-height: 1.6; }
+
+.strip-wrap { display: flex; border-radius: 12px; overflow: hidden; margin-bottom: 1.75rem; border: 0.5px solid var(--color-border-tertiary); }
+.strip { flex: 1; height: 52px; }
+
+.palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-bottom: 1.75rem; }
+.pcard { border: 0.5px solid var(--color-border-tertiary); border-radius: 12px; overflow: hidden; }
+.pswatch { height: 72px; }
+.pinfo { padding: 11px 13px; background: var(--color-background-primary); }
+.prole { font-size: 10px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
+.pname { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 2px; }
+.phex { font-size: 11px; color: var(--color-text-secondary); font-family: var(--font-mono); margin-bottom: 3px; }
+.pvals { font-size: 10px; color: var(--color-text-tertiary); font-family: var(--font-mono); line-height: 1.65; margin-bottom: 7px; }
+.pdesc { font-size: 11px; color: var(--color-text-secondary); line-height: 1.55; border-top: 0.5px solid var(--color-border-tertiary); padding-top: 7px; }
+.pbadge { display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 20px; font-weight: 500; margin-top: 6px; }
+
+.sem-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin-bottom: 1.75rem; }
+.scard { border: 0.5px solid var(--color-border-tertiary); border-radius: 10px; overflow: hidden; }
+.sswatch { height: 32px; }
+.sinfo { padding: 8px 10px; background: var(--color-background-primary); }
+.srole { font-size: 10px; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
+.shex { font-size: 12px; font-family: var(--font-mono); font-weight: 500; color: var(--color-text-primary); }
+.sbg { font-size: 10px; color: var(--color-text-tertiary); font-family: var(--font-mono); }
+
+.notes-box { border: 0.5px solid var(--color-border-tertiary); border-radius: 12px; overflow: hidden; }
+.notes-header { background: var(--color-background-secondary); padding: 10px 14px; display: flex; align-items: center; gap: 8px; }
+.notes-header-text { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.07em; }
+.notes-body { background: var(--color-background-primary); padding: 0; }
+.note-row { display: flex; gap: 12px; padding: 11px 14px; border-bottom: 0.5px solid var(--color-border-tertiary); align-items: flex-start; }
+.note-row:last-child { border-bottom: none; }
+.note-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 4px; }
+.note-text { font-size: 12px; color: var(--color-text-secondary); line-height: 1.65; }
+.note-text strong { font-weight: 500; color: var(--color-text-primary); }
+</style>
+
+<div class="wrap">
+<h2 class="sr-only">Brief final Diklat Suryapena 2026 — Beyond the Surface: konsep tema, design system palette, dan catatan untuk PDD</h2>
+
+<div class="hero">
+  <p class="hero-eyebrow">Tema besar · Diklat Suryapena · UKM Penalaran 2026</p>
+  <p class="hero-title">Beyond the Surface</p>
+  <p class="hero-tagline">"Menyelami Kedalaman Penalaran"</p>
+  <p class="hero-desc">Pengetahuan dan penalaran memiliki sifat seperti samudra: luas, dalam, dan tidak pernah benar-benar selesai dijelajahi. Di permukaannya, informasi tampak mudah dijangkau. Tapi UKM Penalaran bukan tempat berhenti di sana — ini adalah ruang eksplorasi intelektual di mana seseorang belajar menyelami makna, pola, dan kompleksitas di balik permukaan. Semakin dalam seseorang berpikir, semakin ia menyadari bahwa masih banyak hal yang belum dipahami. Suryapena hadir sebagai navigasi dalam perjalanan itu: <em style="color:#D4870E;">Surya</em> sebagai cahaya dan arah pencarian, <em style="color:#EAE8E2;">Pena</em> sebagai gagasan, analisis, dan rekam pemikiran.</p>
+  <div class="hero-rule"></div>
+  <div class="pilar-grid">
+    <div class="pilar">
+      <p class="pilar-num">Pilar I</p>
+      <p class="pilar-title">Kritis & Reflektif</p>
+      <p class="pilar-desc">Tidak berhenti pada informasi permukaan. Berani bertanya, menelusuri makna, dan mempertanyakan asumsi yang ada.</p>
+    </div>
+    <div class="pilar">
+      <p class="pilar-num">Pilar II</p>
+      <p class="pilar-title">Eksplorasi & Keberanian</p>
+      <p class="pilar-desc">Ruang untuk menjelajahi hal-hal di luar kenyamanan. Makin dalam menyelam, makin kaya yang ditemukan.</p>
+    </div>
+    <div class="pilar">
+      <p class="pilar-num">Pilar III</p>
+      <p class="pilar-title">Navigasi & Rekam Pikir</p>
+      <p class="pilar-desc">Pena adalah kompas sekaligus jejak. Menulis bukan sekadar mencatat — tapi membentuk cara berpikir yang lebih tajam.</p>
+    </div>
+  </div>
+</div>
+
+<p class="label">Perjalanan peserta — tiga lapisan kedalaman penalaran</p>
+<div class="layer-grid">
+  <div class="layer" style="background:#E8F2F9;">
+    <p class="layer-zone" style="color:#1A6FA0;">Lapisan I · Permukaan</p>
+    <p class="layer-name" style="color:#062847;">Beyond Ignorance</p>
+    <p class="layer-desc" style="color:#1A6FA0;">Menyadari batas pengetahuan sendiri. Dari "sudah tahu" ke "ternyata masih banyak yang belum dipahami."</p>
+  </div>
+  <div class="layer" style="background:#B5D4F4;">
+    <p class="layer-zone" style="color:#0C447C;">Lapisan II · Tengah</p>
+    <p class="layer-name" style="color:#042C53;">Beyond Information</p>
+    <p class="layer-desc" style="color:#0C447C;">Tidak berhenti di fakta. Menelusuri pola, makna, dan kompleksitas di balik data — berpikir kritis dan reflektif.</p>
+  </div>
+  <div class="layer" style="background:#062847;">
+    <p class="layer-zone" style="color:#5E9BBF;">Lapisan III · Kedalaman</p>
+    <p class="layer-name" style="color:#EAE8E2;">Beyond the Surface</p>
+    <p class="layer-desc" style="color:#A8C4D6;">Membentuk identitas intelektual. Cara berpikir yang kritis, reflektif, dan berani mengeksplorasi yang belum terjamah.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<p class="label">Color palette final</p>
+
+<div class="strip-wrap">
+  <div class="strip" style="background:#062847;"></div>
+  <div class="strip" style="background:#5E9BBF;"></div>
+  <div class="strip" style="background:#EAE8E2;"></div>
+  <div class="strip" style="background:#D4870E;"></div>
+  <div class="strip" style="background:#3A6614;"></div>
+</div>
+
+<div class="palette-grid">
+  <div class="pcard">
+    <div class="pswatch" style="background:#062847;"></div>
+    <div class="pinfo">
+      <p class="prole">Primary</p>
+      <p class="pname">Laut Dalam</p>
+      <p class="phex">#062847</p>
+      <p class="pvals">RGB 6 · 40 · 71<br>HSL 208° · 84% · 15%</p>
+      <p class="pdesc">Dominan. Kedalaman intelektual, otoritas, ketenangan. Background utama, header, teks heading.</p>
+      <span class="pbadge" style="background:#E6F1FB;color:#0C447C;">60% dominasi</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#5E9BBF;"></div>
+    <div class="pinfo">
+      <p class="prole">Secondary</p>
+      <p class="pname">Cakrawala</p>
+      <p class="phex">#5E9BBF</p>
+      <p class="pvals">RGB 94 · 155 · 191<br>HSL 204° · 38% · 56%</p>
+      <p class="pdesc">Harapan, keterbukaan wawasan. Aksen, ikon, link, highlight ringan di atas latar gelap.</p>
+      <span class="pbadge" style="background:#E6F1FB;color:#0C447C;">10% aksen</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#EAE8E2; border-bottom:0.5px solid #D6DAD5;"></div>
+    <div class="pinfo">
+      <p class="prole">Background</p>
+      <p class="pname">Abu Kertas</p>
+      <p class="phex">#EAE8E2</p>
+      <p class="pvals">RGB 234 · 232 · 226<br>HSL 45° · 12% · 90%</p>
+      <p class="pdesc">Warm off-white. Seperti kertas premium. Latar konten, kartu, whitespace, area baca.</p>
+      <span class="pbadge" style="background:#F1EFE8;color:#444441;">Bg utama</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#D4870E;"></div>
+    <div class="pinfo">
+      <p class="prole">Accent / CTA</p>
+      <p class="pname">Cahaya Emas</p>
+      <p class="phex">#D4870E</p>
+      <p class="pvals">RGB 212 · 135 · 14<br>HSL 36° · 87% · 44%</p>
+      <p class="pdesc">Identitas Surya. Sinar yang menembus laut. Tombol utama, badge, kutipan kunci. Satu focal point per halaman.</p>
+      <span class="pbadge" style="background:#FAEEDA;color:#633806;">5% focal</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#3A6614;"></div>
+    <div class="pinfo">
+      <p class="prole">Support</p>
+      <p class="pname">Lumut Hijau</p>
+      <p class="phex">#3A6614</p>
+      <p class="pvals">RGB 58 · 102 · 20<br>HSL 97° · 67% · 24%</p>
+      <p class="pdesc">Organik, tumbuh dalam kesunyian. Tag kategori, ornamen, tekstur pendukung, border tipis.</p>
+      <span class="pbadge" style="background:#EAF3DE;color:#27500A;">5% pendukung</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#FFFFFF; border-bottom:0.5px solid #D6DAD5;"></div>
+    <div class="pinfo">
+      <p class="prole">Surface</p>
+      <p class="pname">Putih Permukaan</p>
+      <p class="phex">#FFFFFF</p>
+      <p class="pvals">RGB 255 · 255 · 255<br>HSL 0° · 0% · 100%</p>
+      <p class="pdesc">Kartu, modal, panel konten. Kontras bersih di atas Abu Kertas.</p>
+      <span class="pbadge" style="background:#F1EFE8;color:#444441;">Kartu & panel</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#3D5265;"></div>
+    <div class="pinfo">
+      <p class="prole">Text Secondary</p>
+      <p class="pname">Abu Biru</p>
+      <p class="phex">#3D5265</p>
+      <p class="pvals">RGB 61 · 82 · 101<br>HSL 208° · 25% · 32%</p>
+      <p class="pdesc">Teks pendukung, caption, label. Desaturasi dari primary, tetap dalam ekosistem biru.</p>
+      <span class="pbadge" style="background:#F1EFE8;color:#444441;">Caption & label</span>
+    </div>
+  </div>
+  <div class="pcard">
+    <div class="pswatch" style="background:#D6DAD5;"></div>
+    <div class="pinfo">
+      <p class="prole">Border</p>
+      <p class="pname">Border Laut</p>
+      <p class="phex">#D6DAD5</p>
+      <p class="pvals">RGB 214 · 218 · 213<br>HSL 108° · 5% · 85%</p>
+      <p class="pdesc">Pembatas visual ringan. Warm-green tint tipis agar selaras ekosistem ocean.</p>
+      <span class="pbadge" style="background:#F1EFE8;color:#444441;">Divider & outline</span>
+    </div>
+  </div>
+</div>
+
+<p class="label">Semantic tokens — status</p>
+<div class="sem-grid">
+  <div class="scard">
+    <div class="sswatch" style="background:#2D7A4F;"></div>
+    <div class="sinfo"><p class="srole">Success</p><p class="shex">#2D7A4F</p><p class="sbg">Bg #E8F5EE</p></div>
+  </div>
+  <div class="scard">
+    <div class="sswatch" style="background:#B8720A;"></div>
+    <div class="sinfo"><p class="srole">Warning</p><p class="shex">#B8720A</p><p class="sbg">Bg #FEF4E4</p></div>
+  </div>
+  <div class="scard">
+    <div class="sswatch" style="background:#B83232;"></div>
+    <div class="sinfo"><p class="srole">Error</p><p class="shex">#B83232</p><p class="sbg">Bg #FCEAEA</p></div>
+  </div>
+  <div class="scard">
+    <div class="sswatch" style="background:#1A6FA0;"></div>
+    <div class="sinfo"><p class="srole">Info</p><p class="shex">#1A6FA0</p><p class="sbg">Bg #E8F2F9</p></div>
+  </div>
+  <div class="scard">
+    <div class="sswatch" style="background:#3A6614;"></div>
+    <div class="sinfo"><p class="srole">Tag</p><p class="shex">#3A6614</p><p class="sbg">Bg #EDF3E6</p></div>
+  </div>
+  <div class="scard">
+    <div class="sswatch" style="background:#D4870E;"></div>
+    <div class="sinfo"><p class="srole">CTA</p><p class="shex">#D4870E</p><p class="sbg">Bg #FEF4E4</p></div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<p class="label">Catatan untuk PDD</p>
+<div class="notes-box">
+  <div class="notes-header">
+    <i class="ti ti-notes" style="font-size:15px;color:var(--color-text-secondary);" aria-hidden="true"></i>
+    <span class="notes-header-text">Notes · wajib dibaca sebelum mulai desain</span>
+  </div>
+  <div class="notes-body">
+    <div class="note-row">
+      <div class="note-dot" style="background:#D4870E;"></div>
+      <p class="note-text"><strong>Cahaya Emas hanya boleh muncul sekali per halaman/slide.</strong> Ini adalah warna paling kuat di palette — kalau dipakai lebih dari satu elemen, efek dramatisnya hilang dan desain jadi ramai.</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#062847;"></div>
+      <p class="note-text"><strong>Jangan ganti teks dengan hitam murni (#000000).</strong> Gunakan Laut Dalam (#062847) untuk semua teks heading dan body — agar ekosistem warna tetap menyatu dan tidak terasa "copy-paste dari template".</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#5E9BBF;"></div>
+      <p class="note-text"><strong>Cakrawala bukan warna background.</strong> Fungsinya sebagai aksen — ikon, underline, highlight kecil. Kalau dijadikan background luas, kesan premium-nya turun drastis.</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#3A6614;"></div>
+      <p class="note-text"><strong>Lumut Hijau paling cocok untuk elemen kecil</strong> seperti tag, label kategori, atau ornamen garis tipis. Hindari pakai sebagai warna teks utama atau tombol — kontrasnya kurang optimal untuk baca.</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#EAE8E2;"></div>
+      <p class="note-text"><strong>Abu Kertas adalah background default semua materi.</strong> Jangan pakai putih murni (#FFF) sebagai latar halaman — terasa terlalu "polos" dan tidak sesuai vibes ocean premium yang dituju.</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#3D5265;"></div>
+      <p class="note-text"><strong>Jangan tambah warna baru di luar 5 warna utama</strong> tanpa konfirmasi ke konseptor. Kalau butuh variasi, gunakan opacity dari warna yang sudah ada — misalnya Laut Dalam 20% opacity untuk overlay ringan.</p>
+    </div>
+    <div class="note-row">
+      <div class="note-dot" style="background:#B83232;"></div>
+      <p class="note-text"><strong>Warna semantic (success, warning, error, info) hanya untuk keperluan fungsional</strong> — notifikasi, status, indikator. Jangan dipakai sebagai warna dekoratif di poster atau konten kreatif.</p>
+    </div>
+  </div>
+</div>
+
+</div>
